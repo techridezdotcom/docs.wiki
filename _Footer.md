@@ -1,0 +1,1 @@
+Techridez wiki footer 
